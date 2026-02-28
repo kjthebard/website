@@ -1,0 +1,123 @@
+{
+  "contract": {
+    "id": "INS-BS-2020-78432",
+    "type": "Bill of Sale",
+    "effectiveDate": "2020-03-15",
+    "expirationDate": "2021-03-15",
+    "policyNumber": "POL-2020-78234",
+    "contractor": {
+      "name": "Prime Insurance Corp",
+      "licenseNumber": "LIC-2019-45678",
+      "address": {
+        "street": "1200 Financial District",
+        "city": "Chicago",
+        "state": "IL",
+        "zipCode": "60601"
+      }
+    },
+    "client": {
+      "id": "CLI-2020-88234",
+      "name": "Acme Manufacturing Inc",
+      "contactPerson": "John Smith",
+      "email": "john.smith@acme.com",
+      "address": {
+        "street": "4500 Industrial Blvd",
+        "city": "Detroit",
+        "state": "MI",
+        "zipCode": "48201"
+      }
+    },
+    "saleDetails": {
+      "itemDescription": "Commercial Property Insurance Policy",
+      "coverageType": "Full Coverage",
+      "premium": {
+        "amount": 45000,
+        "currency": "USD",
+        "paymentFrequency": "Annual"
+      },
+      "deductible": 5000,
+      "coverageLimit": 2500000
+    },
+    "claims": [
+      {
+        "claimId": "CLM-2020-001",
+        "date": "2020-06-12",
+        "type": "Property Damage",
+        "status": "Settled",
+        "amount": {
+          "claimed": 25000,
+          "approved": 22000,
+          "paid": 22000
+        },
+        "description": "Storm damage to warehouse roof"
+      },
+      {
+        "claimId": "CLM-2020-002",
+        "date": "2020-09-28",
+        "type": "Liability",
+        "status": "Settled",
+        "amount": {
+          "claimed": 15000,
+          "approved": 12500,
+          "paid": 12500
+        },
+        "description": "Third party injury on premises"
+      },
+      {
+        "claimId": "CLM-2020-003",
+        "date": "2020-11-05",
+        "type": "Fire Damage",
+        "status": "Closed",
+        "amount": {
+          "claimed": 8500,
+          "approved": 8500,
+          "paid": 8500
+        },
+        "description": "Equipment fire in storage unit"
+      }
+    ],
+    "payments": [
+      {
+        "paymentId": "PAY-2020-001",
+        "date": "2020-03-15",
+        "amount": 45000,
+        "status": "Completed",
+        "method": "Bank Transfer",
+        "reference": "REF-BT-20200315-001"
+      },
+      {
+        "paymentId": "PAY-2020-002",
+        "date": "2020-04-15",
+        "amount": -22000,
+        "status": "Completed",
+        "method": "Check",
+        "reference": "REF-CHK-20200415-001",
+        "description": "Claim settlement - CLM-2020-001"
+      },
+      {
+        "paymentId": "PAY-2020-003",
+        "date": "2020-10-15",
+        "amount": -12500,
+        "status": "Completed",
+        "method": "Bank Transfer",
+        "reference": "REF-BT-20201015-001",
+        "description": "Claim settlement - CLM-2020-002"
+      },
+      {
+        "paymentId": "PAY-2020-004",
+        "date": "2020-11-20",
+        "amount": -8500,
+        "status": "Completed",
+        "method": "Check",
+        "reference": "REF-CHK-20201120-001",
+        "description": "Claim settlement - CLM-2020-003"
+      }
+    ],
+    "netPosition": {
+      "totalPremium": 45000,
+      "totalClaimsPaid": 43000,
+      "netBalance": 2000,
+      "asOf": "2020-12-31"
+    }
+  }
+}
